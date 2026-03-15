@@ -21,9 +21,10 @@
             </tr>
         </thead>
         <tbody>
+            <?php foreach($proizvodi as $pr): ?>
             <tr>
-                <td>Laptop</td>
-                <td>500</td>
+                <td><?php echo $pr['name'] ?></td>
+                <td> <?php echo $pr['price'] ?> </td>
                 <td>
                     <form action="" method="post">
                         <input type="hidden" name="id" value="id-1">
@@ -31,8 +32,9 @@
                     </form>
                 </td>
             </tr>
+            <?php endforeach; ?>
 
-            <tr>
+            <!-- <tr>
                 <td>Kisobran</td>
                 <td>200</td>
                 <td>
@@ -51,7 +53,7 @@
                         <input type="submit" name="submit" value="Kupi">
                     </form>
                 </td>
-            </tr>
+            </tr> -->
 
         </tbody>
     </table>
